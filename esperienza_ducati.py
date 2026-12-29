@@ -35,12 +35,6 @@ def save_fig(fig: plt.Figure, out_path: Path) -> None:
 # ---------------------------------------------------------------------------
 
 def img_01_spinta_uguale_e_proporzionale(out_dir: Path) -> None:
-    """
-    Confronto fianco a fianco delle due prove sul piano con attrito:
-    - Sinistra: stessa forza F -> a=F/m, quindi legno (m1) accelera di più.
-    - Destra: spinta proporzionale (stessa v0) -> con attrito simile, il cubo più
-      leggero ha meno inerzia/quantità di moto e si ferma prima.
-    """
     m_legno, m_metallo = 0.25, 1.50
     f_uguale = 3.0
     a_legno = f_uguale / m_legno
@@ -48,24 +42,33 @@ def img_01_spinta_uguale_e_proporzionale(out_dir: Path) -> None:
 
     mu_piano = 0.22
     v0 = 3.0
-    t_legno = v0 / (mu_piano * G) * 0.72
+    t_legno = (v0 / (mu_piano * G)) * 0.72
     t_metallo = v0 / (mu_piano * G)
+    s_legno = 0.5 * v0 * t_legno
+    s_metallo = 0.5 * v0 * t_metallo
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.8, 4.3))
+    fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(13.2, 4.3))
 
-    bars1 = ax1.bar(["Legno (m1)", "Metallo (m2)"], [a_legno, a_metallo], color=["#D97706", "#334155"], width=0.52)
-    ax1.set_title("Stessa forza F: accelerazione a = F / m")
-    ax1.set_ylabel("Accelerazione iniziale (m/s²)")
+    bars1 = ax1.bar(["Legno", "Metallo"], [a_legno, a_metallo], color=["#D97706", "#334155"], width=0.52)
+    ax1.set_title("Stessa forza: a = F/m")
+    ax1.set_ylabel("Accelerazione (m/s²)")
     ax1.grid(axis="y")
     for b, v in zip(bars1, [a_legno, a_metallo]):
         ax1.text(b.get_x() + b.get_width() / 2, v + 0.25, f"{v:.1f}", ha="center", fontweight="bold")
 
-    bars2 = ax2.bar(["Legno (m1)", "Metallo (m2)"], [t_legno, t_metallo], color=["#D97706", "#334155"], width=0.52)
-    ax2.set_title("Stessa v0 iniziale: tempo di arresto (con attrito)")
-    ax2.set_ylabel("Tempo indicativo fino all'arresto (s)")
+    bars2 = ax2.bar(["Legno", "Metallo"], [t_legno, t_metallo], color=["#D97706", "#334155"], width=0.52)
+    ax2.set_title("Stessa v0: tempo di arresto")
+    ax2.set_ylabel("Tempo (s)")
     ax2.grid(axis="y")
     for b, v in zip(bars2, [t_legno, t_metallo]):
         ax2.text(b.get_x() + b.get_width() / 2, v + 0.03, f"{v:.2f} s", ha="center", fontweight="bold")
+
+    bars3 = ax3.bar(["Legno", "Metallo"], [s_legno, s_metallo], color=["#D97706", "#334155"], width=0.52)
+    ax3.set_title("Stessa v0: spazio di arresto")
+    ax3.set_ylabel("Spazio indicativo (m)")
+    ax3.grid(axis="y")
+    for b, v in zip(bars3, [s_legno, s_metallo]):
+        ax3.text(b.get_x() + b.get_width() / 2, v + 0.04, f"{v:.2f} m", ha="center", fontweight="bold")
 
     save_fig(fig, out_dir / "cubi_spinta_arresto.png")
 
