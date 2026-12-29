@@ -51,7 +51,7 @@ Abbiamo preso due prove della visita, tenendo sempre separato il modello pulito 
 *Sterzo da un lato, inclinazione dall'altro: schema di quello che abbiamo visto sulla moto sospesa.*
 
 ![Accelerazione centripeta e angolo di piega](assets/curva_centripeta_piega.png)
-*Come crescono $a_c$ e $\theta$ al variare di $v$ tenendo fisso il raggio.*
+Come crescono $a_c$ e $\theta$ al variare di $v$ tenendo fisso il raggio.
 
 ![Limite di aderenza in curva](assets/curva_limite_aderenza.png)
 *Extra fuori visita: confronto indicativo tra asfalto asciutto e bagnato.*
