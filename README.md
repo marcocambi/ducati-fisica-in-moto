@@ -1,37 +1,65 @@
-# Ducati — Fisica in moto
+# Fisica in moto — Ducati
 
-Relazione e simulazioni di supporto per la visita laboratoriale Ducati.
+Relazione di supporto (insieme a PPTX/PDF) per **Fisica in moto: dal laboratorio alla teoria** — 3ª Scienze Applicate, Liceo Marconi.
 
-> Nota: i grafici in `assets/` sono simulazioni Python (non misure prese in laboratorio) e servono a confrontare l'andamento teorico.
+> I grafici in `assets/` sono simulazioni Python qualitative (non dati presi in Ducati): servono solo per vedere come si muovono le grandezze rispetto a quello che abbiamo notato.
 
-## File nella cartella
-- `src/urto_1d.py` — simulazione dell'urto elastico 1D al variare del rapporto di massa $m_2 / m_1$ (e confronto con lancio parallelo).
-- `src/curva_limite.py` — simulazione della velocità limite in curva $v_{\max}$ (in $\text{m/s}$) su asfalto asciutto e bagnato.
-- `assets/urto_1d.png` — grafico dell'urto 1D.
-- `assets/curva_limite.png` — grafico della velocità limite in curva.
-
----
-
-## 1. Il tavolo e le due masse
-Due masse ($m_1$ più leggera, $m_2$ più pesante) su un piano dove con attrito: a parità di spinta, quella più leggera si ferma prima:
-
-- **Conservazione della quantità di moto:** $\vec{p}_i = \vec{p}_f$
-- **Urto 1D elastico:** $v_{1,f} = \frac{(m_1 - m_2)v_{1,i} + 2m_2 v_{2,i}}{m_1 + m_2}$, $\quad v_{2,f} = \frac{(m_2 - m_1)v_{2,i} + 2m_1 v_{1,i}}{m_1 + m_2}$
-- **Urto 1D anelastico totale:** $v_f = \frac{m_1 v_{1,i} + m_2 v_{2,i}}{m_1 + m_2}$
-
-![Urto elastico 1D](assets/urto_1d(4).png)
-
-**Lettura del confronto:** quando $m_2$ è molto più grande di $m_1$, la massa leggera inverte di più il moto mentre la massa pesante cambia poco.
+## Gruppo
+* Marco Cambi
+* Giacomo Bagnoli
+* Francesco Battaglia
+* Guido Brotini
+* Raul Riku
 
 ---
 
-## 2. La motocicletta in curva
-Più la curva è stretta o più la velocità sale, più la moto si inclina; il controsterzo fa partire la piega e l'asfalto fornisce la spinta centripeta.
+## 1. Presentazione delle esperienze
 
-- **Accelerazione centripeta:** $a_c = \frac{v^2}{r}$
-- **Angolo di piega ideale:** $\tan\theta = \frac{v^2}{rg}$
-- **Limite di aderenza (estensione teorica fuori lab):** $v_{\max} = \sqrt{\mu_s r g}$ (in $\text{m/s}$)
+Abbiamo preso due prove della visita, tenendo sempre separato il modello pulito da quello che succede davvero:
 
-![Velocità limite in curva](assets/curva_limite(2).png)
+1. **Il tavolo e le due masse:** due cubi liberi (niente fili o attacchi), uno di legno ($m_1$) e uno di metallo più pesante ($m_2$), su un tavolo normale con attrito.
+   * **Stessa forza:** il legno accelera di più, il metallo fa più fatica a muoversi.
+   * **Stessa velocità iniziale:** per farli partire circa uguali servono spinte diverse; con l'attrito sul piano il cubo leggero perde velocità in fretta e si ferma prima.
+   * **Urti frontali e obliqui:** rimbalzo netto del cubo leggero, deviazioni in 2D e perdite evidenti rispetto a un conto "perfetto".
+2. **La motocicletta in curva:** una moto vera con le ruote legate e sospese (senza cavalletto) e un compagno seduto sopra. Girando il manubrio a sinistra si tende a cadere/inclinare a destra, e viceversa: si vede bene l'innesco del controsterzo.
 
-**Lettura del confronto:** asfalto asciutto ($\mu_s = 0{,}9$) contro bagnato ($\mu_s = 0{,}4$). Sul bagnato il limite scende subito e, per via della radice quadrata, non raddoppia raddoppiando il raggio.
+---
+
+## 2. Collegamento con la teoria
+
+### Esperienza 1 — Il tavolo e le due masse
+* **2ª legge di Newton:** $\vec{F}_{\text{tot}} = m\vec{a}$ — a parità di forza, più massa hai ($m$ in $\text{kg}$) e meno acceleri.
+* **Quantità di moto e urti:** $\vec{p} = m\vec{v}$, che in assenza di spinte esterne si conserva ($\vec{p}_i = \vec{p}_f$). Nell'urto 1D elastico ideale:
+  $$v_{1,f} = \frac{(m_1 - m_2)v_{1,i} + 2m_2 v_{2,i}}{m_1 + m_2}, \qquad v_{2,f} = \frac{(m_2 - m_1)v_{2,i} + 2m_1 v_{1,i}}{m_1 + m_2}$$
+* **Urto 2D:** vale lo stesso bilancio su $x$ e $y$, ma sul tavolo reale attrito e urti non elastici tagliano via sia rimbalzo che spazio.
+
+![Schema dei cubi sul tavolo](assets/schema_cubi_tavolo.png)
+*I due cubi liberi sul piano con attrito: differenza di massa e di risposta alla mano.*
+
+![Spinta e arresto dei cubi](assets/cubi_spinta_arresto.png)
+*Confronto qualitativo tra stessa forza ($a = F/m$) e stessa $v_0$ (tempi e spazi indicativi).*
+
+![Urti frontale e obliquo](assets/urti_frontale_obliquo.png)
+*Rimbalzo con perdite nell'urto frontale e deviazione angolare in quello obliquo.*
+
+### Esperienza 2 — La motocicletta in curva
+* **Accelerazione centripeta:** $a_c = \frac{v^2}{r}$ — sale col quadrato della velocità $v$ ($\text{m/s}$) e cala se il raggio $r$ ($\text{m}$) è più largo.
+* **Angolo di piega ideale:** $\tan\theta = \frac{v^2}{rg}$ — lega inclinazione $\theta$, velocità e raggio con $g = 9{,}81\text{ m/s}^2$.
+* **Limite di aderenza** *(non fatto in lab, solo extra)*: $v_{\max} = \sqrt{\mu_s r g}$ — la radice fa capire che il margine non raddoppia lineare, e il coefficiente $\mu_s$ cambia tutto.
+
+![Controsterzo sulla moto](assets/controsterzo_moto.png)
+*Sterzo da un lato, inclinazione dall'altro: schema di quello che abbiamo visto sulla moto sospesa.*
+
+![Accelerazione centripeta e angolo di piega](assets/curva_centripeta_piega.png)
+*Come crescono $a_c$ e $\theta$ al variare di $v$ tenendo fisso il raggio.*
+
+![Limite di aderenza in curva](assets/curva_limite_aderenza.png)
+*Extra fuori visita: confronto indicativo tra asfalto asciutto e bagnato.*
+
+---
+
+## 3. Conclusione
+
+Quello che ti resta in testa è che la fisica non è solo fare i conti a fine capitolo: l'inerzia, l'attrito e il controsterzo li vedi subito, ma poi serve non confondere una simulazione con una misura.
+
+Struttura repo: `README.md`, `esperienza_ducati.py`, `assets/` (6 PNG).
