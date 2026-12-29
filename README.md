@@ -1,12 +1,12 @@
 # Ducati — Fisica in moto
 
-Appunti e grafici di supporto per la visita laboratoriale Ducati (3ª superiore, Liceo Scientifico — Scienze Applicate).
+Appunti e grafici di supporto per la visita laboratoriale Ducati.
 
 > I grafici in `assets/` sono solo simulazioni fatte al volo con Python per vedere come cambiano i numeri, non misure prese lì.
 
 ## Cosa c'è nella repo
 
-- `src/urto_1d.py`: sweep di $m_2/m_1$ per l'urto elastico 1D.
+- `src/urto_1d.py`: prove di $m_2/m_1$ per l'urto elastico 1D.
 - `src/curva_limite.py`: controllo teorico su $v_{\max}$ in curva al variare di $r$ e $\mu_s$.
 - `assets/urto_1d.png`: grafico dell'urto 1D.
 - `assets/curva_limite%20(2).png`: grafico della curva (asciutto/bagnato).
