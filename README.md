@@ -16,7 +16,7 @@ Appunti e grafici di supporto per la visita laboratoriale Ducati.
 ## 1. Urti sul tavolo
 
 ### Cosa abbiamo visto
-Due masse diverse ($m_1$ più leggera, $m_2$ più pesante) su un piano quasi senza attrito, fatte scontrare in 1D e in 2D. Senza troppi vincoli o attrito che sporcano il bilancio, durante l'urto puoi trattare il sistema come isolato.
+Due masse diverse ($m_1$ più leggera, $m_2$ più pesante) su un piano con attrito, fatte scontrare in 1D e in 2D. Si è visto anche che, a parità di spinta/forza, la massa più leggera si fermava prima. Quindi il modello ideale serve solo come prima lettura dell'urto, non come bilancio perfetto.
 
 ### Formule
 Quantità di moto totale prima e dopo uguale:
