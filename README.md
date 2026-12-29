@@ -2,14 +2,13 @@
 
 Relazione per l'attività **Fisica in moto: dal laboratorio alla teoria**.
 
-> **Nota metodologica:** i grafici in `assets/` sono **simulazioni Python qualitative** (non misure o telemetria Ducati) e servono per confrontare l'andamento teorico con ciò che abbiamo osservato.
+> **Nota metodologica:** i grafici in `assets/` sono **simulazioni Python qualitative** (non misure) e servono per confrontare l'andamento teorico con ciò che abbiamo osservato.
 
 | Informazione | Dettaglio |
 | :--- | :--- |
-| **Contesto** | Visita laboratoriale Ducati — analisi tra modello ideale e condizioni reali |
-| **Esperienze** | Il tavolo e le due masse · La motocicletta in curva |
+| **Contesto** | Visita laboratoriale Ducati, analisi tra modello ideale e condizioni reali |
+| **Esperienze** | Il tavolo e le due masse -- La motocicletta in curva |
 | **Gruppo** | Marco Cambi, Giacomo Bagnoli, Francesco Battaglia, Guido Brotini, Raul Riku |
-| **Codice** | `esperienza_ducati.py` (genera i 6 PNG in `assets/`) |
 
 ---
 
@@ -23,17 +22,17 @@ Relazione per l'attività **Fisica in moto: dal laboratorio alla teoria**.
 
 ## 1. Presentazione delle esperienze
 
-Abbiamo scelto due prove della visita, tenendo sempre separato il conto pulito da quello che succede davvero:
+Abbiamo scelto due prove della visita, tenendo sempre separato la teoria (ad esempio non considerando l'attrito dell'aria) e la pratica:
 
 * **Il tavolo e le due masse:** due cubi liberi (niente fili o attacchi), uno di legno ($m_1$) e uno di metallo più pesante ($m_2$), su un tavolo normale con attrito.
   * **Stessa forza:** il legno sembra più leggero, il metallo, causa inerzia, è più pesante da spostare.
-  * **Stessa velocità iniziale:** per farli partire circa uguali servono spinte diverse; con l'attrito sul piano il cubo leggero perde velocità in fretta e si ferma prima.
-  * **Urti frontali e obliqui:** rimbalzo netto del cubo leggero, deviazioni in 2D e perdite evidenti rispetto a un conto "perfetto".
-* **La motocicletta in curva:** una moto vera con le ruote legate e sospese (senza cavalletto) e un compagno seduto sopra. Girando il manubrio a sinistra si tende a cadere/inclinare a destra, e viceversa: si vede bene l'innesco del controsterzo.
+  * **Stessa velocità iniziale:** per farli partire con una velocità piu o meno uguale servono spinte diverse. Con l'attrito sul piano il cubo leggero perde velocità in fretta e si ferma prima.
+  * **Urti frontali e obliqui:** rimbalzo del cubo leggero, deviazioni in 2D e perdite evidenti rispetto a un conto teorico.
+* **La motocicletta in curva:** una moto con le ruote legate e sospese e Vincenzo seduto sopra. Girando il manubrio a sinistra si tende a cadere a destra, e viceversa.
 
 ---
 
-## 2. Ora uno sguardo alle formule
+## 2. Ora uno sguardo alle formule 
 
 ### Esperienza 1 — Il tavolo e le due masse
 
