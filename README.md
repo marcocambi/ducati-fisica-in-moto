@@ -26,14 +26,14 @@ Relazione per l'attività **Fisica in moto: dal laboratorio alla teoria**.
 Abbiamo scelto due prove della visita, tenendo sempre separato il conto pulito da quello che succede davvero:
 
 * **Il tavolo e le due masse:** due cubi liberi (niente fili o attacchi), uno di legno ($m_1$) e uno di metallo più pesante ($m_2$), su un tavolo normale con attrito.
-  * **Stessa forza:** il legno accelera di più, il metallo fa più fatica a muoversi.
+  * **Stessa forza:** il legno sembra più leggero, il metallo, causa inerzia, è più pesante da spostare.
   * **Stessa velocità iniziale:** per farli partire circa uguali servono spinte diverse; con l'attrito sul piano il cubo leggero perde velocità in fretta e si ferma prima.
   * **Urti frontali e obliqui:** rimbalzo netto del cubo leggero, deviazioni in 2D e perdite evidenti rispetto a un conto "perfetto".
 * **La motocicletta in curva:** una moto vera con le ruote legate e sospese (senza cavalletto) e un compagno seduto sopra. Girando il manubrio a sinistra si tende a cadere/inclinare a destra, e viceversa: si vede bene l'innesco del controsterzo.
 
 ---
 
-## 2. Collegamento con la teoria fisica
+## 2. Ora uno sguardo alle formule
 
 ### Esperienza 1 — Il tavolo e le due masse
 
