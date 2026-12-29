@@ -9,7 +9,7 @@ Appunti e grafici di supporto per la visita laboratoriale Ducati.
 - `src/urto_1d.py`: prove di $m_2/m_1$ per l'urto elastico 1D.
 - `src/curva_limite.py`: controllo teorico su $v_{\max}$ in curva al variare di $r$ e $\mu_s$.
 - `assets/urto_1d.png`: grafico dell'urto 1D.
-- `assets/curva_limite%20(2).png`: grafico della curva (asciutto/bagnato).
+- `assets/curva_limite(2).png`: grafico della curva (asciutto/bagnato).
 
 ---
 
